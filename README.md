@@ -1,2 +1,2 @@
 # Semester-Project-02
-It has the follow up work from semester project-01 repository
+    Follow-up work from Semester-Project-01, focusing on the theoretical study of weak-value amplification in polarimetry. 
